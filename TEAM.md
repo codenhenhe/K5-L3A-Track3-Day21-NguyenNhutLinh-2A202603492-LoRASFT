@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Nguyễn Nhựt Linh 2A202603492 · Lớp: L3A · Repo: [K5-L3A-Track3-Day21-NguyenNhutLinh-2A202603492-LoRASFT](https://github.com/codenhenhe/K5-L3A-Track3-Day21-NguyenNhutLinh-2A202603492-LoRASFT)
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Nguyễn Nhựt Linh (trưởng nhóm) | 2A202603492 | Thực hiện CP1–CP4 và tổng hợp báo cáo | có |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NguyenNhutLinh-2A202603492
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3 và CP4.
+- Đã làm gì: Kiểm tra loss mask và train adapter LoRA cho Qwen3-0.6B trên dữ liệu LogiX. So sánh model gốc với model gắn adapter trên tập dev, kiểm tra khả năng text-to-SQL, rồi xuất và chấm lại ba bản GGUF. Tổng hợp kết quả vào báo cáo và tải adapter cùng các file GGUF lên Hugging Face.
+- Đóng góp: 100%
